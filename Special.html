@@ -1,0 +1,152 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <title>SRestro Special Menu</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+
+    <style>
+        body {
+            font-family: Georgia, serif;
+            background-color: #f4fdfd;
+            margin: 0;
+        }
+
+        /* ===== HEADER ===== */
+        .site-header {
+            background: linear-gradient(90deg, #FFD700, #FAFAD2);
+            padding: 12px 20px;
+            box-shadow: 0 4px 10px rgba(0,0,0,0.3);
+        }
+
+        .header-bar {
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            flex-wrap: wrap;
+        }
+
+        .logo {
+            width: 80px;
+        }
+
+        .menu-title {
+            color: #8B4513;
+            margin: 0;
+            font-size: 26px;
+            text-align: center;
+            flex: 1;
+        }
+
+        .contact-btn {
+            background-color: #C9807F;
+            color: #FFF8DC;
+            padding: 8px 18px;
+            border-radius: 20px;
+            text-decoration: none;
+            font-weight: bold;
+            transition: all 0.3s ease;
+	    margin-left: 12px;
+        }
+
+        .contact-btn:hover {
+            background-color: #FFF8DC;
+            color: #8B4513;
+            box-shadow: 0 4px 8px rgba(0,0,0,0.2);
+        }
+
+        /* ===== SPECIAL MENU ===== */
+        .special-menu {
+            background-color: #FFF8DC;
+            padding: 30px;
+            margin: 30px auto;
+            width: 80%;
+            border-radius: 12px;
+            box-shadow: 0 10px 25px rgba(0,0,0,0.2);
+        }
+
+        .special-title {
+            color: #8B4513;
+            text-align: center;
+            margin-bottom: 25px;
+            border-bottom: 2px solid #FFD700;
+            padding-bottom: 8px;
+        }
+
+        .special-item {
+            display: flex;
+            justify-content: space-between;
+            padding: 12px 0;
+            border-bottom: 1px dashed #C9807F;
+            color: #4B2E2E;
+            font-size: 16px;
+            font-weight: 500;
+        }
+
+        /* ===== FOOTER ===== */
+        footer {
+            background: #333;
+            color: white;
+            text-align: center;
+            padding: 15px;
+            margin-top: 30px;
+        }
+    </style>
+</head>
+
+<body>
+
+<!-- ===== HEADER ===== -->
+<header class="site-header">
+    <div class="header-bar">
+        <a href="Home.html">
+            <img src="logo.jpg" alt="SRestro Logo" class="logo">
+        </a>
+
+        <h1 class="menu-title">Special Menu</h1>
+	<a href="Reservation.html" class="contact-btn">
+            Reservation
+        </a>
+	<a href="Gallary.html" class="contact-btn">Gallery</a>
+        <a href="Contact Us.html" class="contact-btn">Contact</a>
+    </div>
+</header>
+
+<!-- ===== SPECIAL MENU ===== -->
+<div class="special-menu">
+    <h2 class="special-title">Today’s Special</h2>
+	<p style="text-align:center;">
+	    Savor the taste, soak in the ambiance, and embrace the style, only at SRestro.
+	</p><br><br>
+    <div class="special-item">
+        <span>Chef’s Special Chicken Biryani</span>
+        <span>₹320</span>
+    </div>
+
+    <div class="special-item">
+        <span>Paneer Butter Masala</span>
+        <span>₹260</span>
+    </div>
+
+    <div class="special-item">
+        <span>Mixed NonVeg Biryani</span>
+        <span>₹350</span>
+    </div>
+
+    <div class="special-item">
+        <span>Mutton Kebab</span>
+        <span>₹380</span>
+    </div>
+
+    <div class="special-item">
+        <span>Fresh Lime Soda</span>
+        <span>₹90</span>
+    </div>
+</div>
+
+<!-- ===== FOOTER ===== -->
+<footer>
+    &copy; 2026 SRestro | Hyderabad, India
+</footer>
+
+</body>
+</html>

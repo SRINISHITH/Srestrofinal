@@ -1,0 +1,211 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <title>User Registration | SRestro</title>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+
+    <!-- Bootstrap 3 -->
+    <link rel="stylesheet" href="https://maxcdn.bootstrapcdn.com/bootstrap/3.3.7/css/bootstrap.min.css">
+
+    <!-- jQuery & Bootstrap JS -->
+    <script src="https://ajax.googleapis.com/ajax/libs/jquery/3.3.1/jquery.min.js"></script>
+    <script src="https://maxcdn.bootstrapcdn.com/bootstrap/3.3.7/js/bootstrap.min.js"></script>
+
+    <style>
+        body {
+            background: url("img14.jpg") no-repeat center center fixed;
+            background-size: cover;
+            margin: 0;
+            font-family: Georgia, serif;
+        }
+
+        /* ===== HEADER ===== */
+        .site-header {
+            background: linear-gradient(90deg, #FFD700, #FAFAD2);
+            padding: 12px 20px;
+            box-shadow: 0 4px 10px rgba(0,0,0,0.3);
+        }
+
+        .header-bar {
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            flex-wrap: wrap;
+        }
+
+        .logo {
+            width: 80px;
+        }
+
+        .site-header h1 {
+            color: #8B4513;
+            margin: 0;
+            font-size: 26px;
+            text-align: center;
+            flex: 1;
+        }
+
+        .contact-btn {
+            background-color: #C9807F;
+            color: #FFF8DC;
+            padding: 8px 18px;
+            border-radius: 20px;
+            text-decoration: none;
+            font-weight: bold;
+            transition: all 0.3s ease;
+        }
+
+        .contact-btn:hover {
+            background-color: #FFF8DC;
+            color: #8B4513;
+            box-shadow: 0 4px 8px rgba(0,0,0,0.2);
+        }
+
+        /* ===== FORM BOX ===== */
+        .register-box {
+            background-color: #fff;
+            width: 420px;
+            padding: 25px;
+            margin: 40px auto;
+            border-radius: 12px;
+            box-shadow: 0 10px 30px rgba(0,0,0,0.2);
+        }
+
+        input {
+            width: 100%;
+            padding: 8px;
+            border-radius: 6px;
+            border: 1px solid #ccc;
+        }
+
+        label {
+            margin-top: 8px;
+        }
+
+        .required {
+            color: red;
+        }
+
+        .btn-group-custom {
+            text-align: center;
+            margin-top: 15px;
+        }
+
+        .btn-info {
+            background-color: #FFD700;
+            color: #8B4513;
+            border: none;
+            font-weight: bold;
+        }
+
+        .btn-info:hover {
+            background-color: #FAFAD2;
+            box-shadow: 0 4px 8px rgba(0,0,0,0.2);
+        }
+    </style>
+</head>
+
+<body>
+
+<!-- ===== HEADER ===== -->
+<header class="site-header">
+    <div class="header-bar">
+        <a href="Home.html">
+            <img src="logo.jpg" alt="SRestro Logo" class="logo">
+        </a>
+
+        <h1>User Registration</h1>
+
+        <a href="Login.html" class="contact-btn">Login</a>
+    </div>
+</header>
+
+<!-- ===== REGISTRATION FORM ===== -->
+<div class="register-box">
+    <form>
+
+        <label>Username <span class="required">*</span></label>
+        <input type="text" required>
+
+        <label>Password <span class="required">*</span></label>
+        <input type="password" required>
+
+        <label>Confirm Password <span class="required">*</span></label>
+        <input type="password" required>
+
+        <label>First Name <span class="required">*</span></label>
+        <input type="text" required>
+
+        <label>Last Name <span class="required">*</span></label>
+        <input type="text" required>
+
+        <label>Date of Birth <span class="required">*</span></label>
+        <input type="date" required>
+
+        <label>Email <span class="required">*</span></label>
+        <input type="email" required>
+
+        <label>Telephone <span class="required">*</span></label>
+        <input type="tel" required>
+
+        <label>Address <span class="required">*</span></label>
+        <input type="text" required>
+
+        <label>Zip Code <span class="required">*</span></label>
+        <input type="text" required>
+
+        <h6 class="text-center" style="margin-top:12px;">
+            Already Registered? <a href="Login.html">Click here</a>
+        </h6>
+
+        <div class="btn-group-custom">
+            <button type="button" class="btn btn-info btn-lg" data-toggle="modal" data-target="#submitModal">
+                Submit
+            </button>
+
+            <button type="button" class="btn btn-danger btn-lg" data-toggle="modal" data-target="#cancelModal">
+                Cancel
+            </button>
+        </div>
+    </form>
+</div>
+
+<!-- ===== SUBMIT MODAL ===== -->
+<div class="modal fade" id="submitModal">
+    <div class="modal-dialog modal-sm">
+        <div class="modal-content">
+            <div class="modal-header">
+                <button class="close" data-dismiss="modal">&times;</button>
+                <h4 class="modal-title">User Registration</h4>
+            </div>
+            <div class="modal-body text-center">
+                <p>Registration completed successfully ✔</p>
+                <button class="btn btn-success" data-dismiss="modal">Close</button>
+            </div>
+        </div>
+    </div>
+</div>
+
+<!-- ===== CANCEL MODAL ===== -->
+<div class="modal fade" id="cancelModal">
+    <div class="modal-dialog modal-sm">
+        <div class="modal-content">
+            <div class="modal-header">
+                <button class="close" data-dismiss="modal">&times;</button>
+                <h4 class="modal-title">User Registration</h4>
+            </div>
+            <div class="modal-body text-center">
+                <p>Registration not completed ❌</p>
+                <button class="btn btn-default" data-dismiss="modal">Close</button>
+            </div>
+        </div>
+    </div>
+</div>
+
+<p class="text-center text-danger">
+    <b>Note:</b> Please ensure all details are correct. Fields marked with * are mandatory.
+</p>
+
+</body>
+</html>

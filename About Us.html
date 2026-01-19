@@ -1,0 +1,183 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>About SRestro</title>
+
+    <!-- Bootstrap -->
+    <link rel="stylesheet" href="https://maxcdn.bootstrapcdn.com/bootstrap/3.3.7/css/bootstrap.min.css">
+
+    <!-- Font Awesome -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+
+    <style>
+        body {
+            background: url("img9.jpg") no-repeat center center fixed;
+            background-size: cover;
+            font-family: 'Georgia', serif;
+            margin: 0;
+        }
+
+        /* ===== HEADER ===== */
+        .header-row {
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            background: linear-gradient(90deg, #FFD700, #FAFAD2);
+            padding: 12px 30px;
+            border-radius: 8px;
+            box-shadow: 0 4px 10px rgba(0,0,0,0.3);
+            flex-wrap: wrap;
+        }
+
+        .logo img {
+            height: 50px;
+        }
+
+        .about-us h2 {
+            color: #8B4513;
+            font-size: 26px;
+            margin: 0;
+            text-align: center;
+        }
+
+        .contact-btn {
+	    background-color: #C9807F;
+            color: #FFF8DC;
+            padding: 8px 18px;
+            border-radius: 20px;
+	    display: inline-block;
+	    margin: 0 4px;   /* 👈 was 13px, now tight */
+	    font-family: inherit;
+	    font-size: 14px;
+	    font-weight: 500;
+	    text-decoration: none;
+	    transition: 0.3s;
+	}
+
+
+        .contact-btn:hover {
+            background-color: #FFF8DC;
+            color: #8B4513;
+            box-shadow: 0 4px 8px rgba(0,0,0,0.2);
+        }
+	.header-actions {
+	    display: flex;
+	    gap: 6px; /* perfect controlled spacing */
+		}
+
+
+        /* ===== ABOUT SECTION ===== */
+        .about-section {
+            background-color: rgba(255, 255, 255, 0.9);
+            padding: 40px 30px;
+            margin: 40px auto;
+            border-radius: 12px;
+            max-width: 900px;
+            box-shadow: 0 10px 25px rgba(0,0,0,0.2);
+        }
+
+        .about-section h2 {
+            color: #8B4513;
+            margin-bottom: 15px;
+        }
+
+        .about-section p {
+            color: #004D4D;
+            font-size: 16px;
+            line-height: 1.7;
+        }
+
+        /* ===== FOOTER ===== */
+        footer {
+            background-color: #333;
+            color: #fff;
+            padding: 30px 20px;
+            text-align: center;
+            margin-top: 40px;
+        }
+
+        footer a {
+            color: #FFD700;
+            text-decoration: none;
+        }
+
+        footer a:hover {
+            color: #66CDAA;
+        }
+
+        @media (max-width: 700px) {
+            .header-row {
+                flex-direction: column;
+                gap: 15px;
+                text-align: center;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+<!-- ===== HEADER ===== -->
+<div class="header-row">
+    <a href="Home.html" class="logo">
+        <img src="logo2.png" alt="SRestro Logo">
+    </a>
+
+    <div class="about-us">
+        <h2>About Us</h2>
+    </div>
+	<div class="header-actions">
+	    <a href="Gallary.html" class="contact-btn">Gallery</a>
+	    <a href="Contact Us.html" class="contact-btn">Contact</a>
+	</div>
+</div>
+
+<!-- ===== ABOUT CONTENT ===== -->
+<div class="about-section">
+    <div class="row">
+        <div class="col-md-4 text-center">
+            <img src="logo.jpg" alt="SRestro Logo" style="width:120px; border-radius:12px; margin-top: 50px;">
+        </div>
+	
+
+        <div class="col-md-8">
+            <h2>About SRestro</h2>
+            <p>
+                SRestro is an elegant mid-scale hotel and convention centre in Hyderabad, India, offering a refined blend of comfort and sophistication.
+                Guests enjoy spacious, thoughtfully designed rooms with complimentary high-speed Wi-Fi, along with premium banqueting and conference
+                facilities equipped with modern technology.
+            </p>
+            <p>
+                Our curated dining experiences include separate vegetarian and non-vegetarian restaurants, delivering exceptional quality and service
+                for both leisure and business travelers.
+            </p>
+
+	    <h2>Values</h2>
+            <h3>Honesty </h3>
+		<p>
+		We believe in building trust with our guests, employees and partners by conducting our business transparently and ethically. Hard work
+		</p>
+		<p>
+		We believe there are no shortcuts to success. We work hard as a team to delight our guests which will in turn ensure our continued success.</p>
+	    <h3>Hospitality</h3>
+		<p>
+		For us, a guest is equivalent to God and we shall always extend him the greatest welcome and warmest service.</p>
+	    <h3>Hygiene</h3>
+		<p>
+		Food is sacred. It is therefore our duty to keep our cuisine pure by following the most stringent hygiene standards in preparing and serving it. </p>
+        </div>
+    </div>
+</div>
+
+<!-- ===== FOOTER ===== -->
+<footer>
+    <p>Visit us at: <a href="https://about.me/sri_nishith" target="_blank">www.srestro.com</a></p>
+    <p>Nizampet, Hyderabad, India</p>
+    <p>Contact: <a href="mailto:srinishith@srestro.com">srinishith@srestro.com</a></p>
+    <p>&copy; 2026 SRestro. All Rights Reserved.</p>
+</footer>
+
+</body>
+</html>

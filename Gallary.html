@@ -1,0 +1,156 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Gallery | SRestro</title>
+
+    <!-- Bootstrap -->
+    <link rel="stylesheet" href="https://maxcdn.bootstrapcdn.com/bootstrap/3.3.7/css/bootstrap.min.css">
+
+    <style>
+        body {
+            background: url("img9.jpg") no-repeat center center fixed;
+            background-size: cover;
+            font-family: 'Georgia', serif;
+            margin: 0;
+        }
+
+        /* ===== HEADER ===== */
+        .header-row {
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            background: linear-gradient(90deg, #FFD700, #FAFAD2);
+            padding: 12px 30px;
+            border-radius: 8px;
+            margin: 15px;
+            box-shadow: 0 4px 10px rgba(0,0,0,0.3);
+            flex-wrap: wrap;
+        }
+
+        .logo img {
+            height: 50px;
+        }
+
+        .header-title h2 {
+            color: #8B4513;
+            margin: 0;
+            font-size: 26px;
+        }
+
+        .contact-btn {
+	    background-color: #C9807F;
+            color: #FFF8DC;
+            padding: 8px 18px;
+            border-radius: 20px;
+	    display: inline-block;
+	    margin: 0 4px;   /* 👈 was 13px, now tight */
+	    font-family: inherit;
+	    font-size: 14px;
+	    font-weight: 500;
+	    text-decoration: none;
+	    transition: 0.3s;
+	}
+
+
+        .contact-btn:hover {
+            background-color: #FFF8DC;
+            color: #8B4513;
+            box-shadow: 0 4px 8px rgba(0,0,0,0.2);
+        }
+
+        /* ===== CONTENT ===== */
+        .about-section {
+            background-color: rgba(255,255,255,0.9);
+            padding: 30px;
+            margin: 30px auto;
+            max-width: 1000px;
+            border-radius: 12px;
+            box-shadow: 0 10px 25px rgba(0,0,0,0.2);
+        }
+
+        /* ===== GALLERY ===== */
+        .gallery {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(180px, 1fr));
+            gap: 15px;
+        }
+
+        .gallery img {
+            width: 100%;
+            height: 160px;
+            object-fit: cover;
+            border-radius: 10px;
+            box-shadow: 0 6px 12px rgba(0,0,0,0.25);
+            transition: transform 0.3s;
+        }
+
+        .gallery img:hover {
+            transform: scale(1.05);
+        }
+
+        /* ===== FOOTER ===== */
+        footer {
+            background-color: #333;
+            color: #fff;
+            padding: 25px;
+            text-align: center;
+            margin-top: 40px;
+        }
+
+        footer a {
+            color: #FFD700;
+            text-decoration: none;
+        }
+
+        @media (max-width: 700px) {
+            .header-row {
+                flex-direction: column;
+                gap: 10px;
+                text-align: center;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+<!-- ===== HEADER ===== -->
+<div class="header-row">
+    <a href="Home.html" class="logo">
+        <img src="logo2.png" alt="SRestro Logo">
+    </a>
+
+    <div class="header-title">
+        <h2>Gallery</h2>
+    </div>
+	<div class="header-actions">
+	    <a href="Home.html" class="contact-btn">Home</a>
+	    <a href="Contact Us.html" class="contact-btn">Contact</a>
+	</div>
+	
+</div>
+
+<!-- ===== GALLERY SECTION ===== -->
+<div class="about-section">
+    <div class="gallery">
+        <img src="img15.jpg" alt="Restaurant Image 1">
+        <img src="img2.jpg" alt="Restaurant Image 2">
+        <img src="img3.jpg" alt="Restaurant Image 3">
+        <img src="img4.jpg" alt="Restaurant Image 4">
+	<img src="img16.jpg" alt="Restaurant Image 16">
+	<img src="img17.jpg" alt="Restaurant Image 17">
+    </div>
+</div>
+
+<!-- ===== FOOTER ===== -->
+<footer>
+    <p>Visit us: <a href="https://about.me/sri_nishith" target="_blank">www.srestro.com</a></p>
+    <p>Nizampet, Hyderabad, India</p>
+    <p>Email: <a href="mailto:srinishith@srestro.com">srinishith@srestro.com</a></p>
+    <p>&copy; 2026 SRestro. All Rights Reserved.</p>
+</footer>
+
+</body>
+</html>
